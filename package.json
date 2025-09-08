@@ -1,0 +1,45 @@
+{
+  "name": "dao-lite_treasury",
+  "version": "1.0.0",
+  "description": "A compact governance + treasury system for Stacks built in Clarity.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "check": "clarinet check",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "build": "tsc -p tsconfig.json",
+    "deploy:testnet": "ts-node scripts/deploy-testnet.ts",
+    "deploy:mainnet": "ts-node scripts/deploy-mainnet.ts",
+    "init": "ts-node scripts/initialize-contracts.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/artuncingoz/dao-lite_treasury.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/artuncingoz/dao-lite_treasury/issues"
+  },
+  "homepage": "https://github.com/artuncingoz/dao-lite_treasury#readme",
+  "dependencies": {
+    "@stacks/network": "^7.2.0",
+    "@stacks/transactions": "^7.2.0",
+    "dotenv": "^17.2.2"
+  },
+  "devDependencies": {
+    "@hirosystems/clarinet-sdk": "^3.5.0",
+    "@types/node": "^24.3.1",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2",
+    "vitest": "^3.2.4",
+    "vitest-environment-clarinet": "^2.3.0"
+  }
+}

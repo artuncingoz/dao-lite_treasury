@@ -1,0 +1,9 @@
+[project]
+name = "dao-lite"
+
+[contracts.dao-lite]
+path = "contracts/dao-lite.clar"
+clarity_version = 2
+
+[repl]
+costs_version = 2
